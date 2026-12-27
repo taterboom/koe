@@ -1,6 +1,6 @@
 # Koe（声）
 
-44san 旗下各产品共用的用户反馈服务，以产品标识（product key）区分产品。首个接入的产品是飛雷神 `hiraishin`。
+44san 旗下各产品共用的用户反馈服务，以产品标识（product key）区分产品。已接入的产品：飛雷神 `hiraishin`、VoxCraft `voxcraft`。
 
 一个 Cloudflare Worker、一个 D1、静态产品配置，与 [menkyo](../menkyo) 同一套技术栈和原则。用户在网页上主动填写并提交反馈；产品本身不上报任何数据。开发者在一个简单的管理后台查看反馈，并配置邮件和飞书通知。
 

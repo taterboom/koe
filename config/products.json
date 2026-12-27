@@ -8,5 +8,15 @@
     },
     "logo_url": "https://hiraishin.44san.com/mark.svg",
     "kinds": ["feature", "bug", "other"]
+  },
+  "voxcraft": {
+    "name": "VoxCraft",
+    "display_name": {
+      "zh": "VoxCraft",
+      "ja": "VoxCraft",
+      "en": "VoxCraft"
+    },
+    "logo_url": "https://voxcraft.44san.com/favicon.svg",
+    "kinds": ["bug", "feature", "other"]
   }
 }
